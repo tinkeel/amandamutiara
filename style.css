@@ -1,0 +1,89 @@
+
+   /* Menggunakan font Inter */
+body {
+    font-family: 'Inter', sans-serif;
+}
+/* Efek klik tombol yang lebih baik */
+.btn-calc {
+    transition: all 0.1s ease-in-out;
+}
+.btn-calc:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+/* Menggunakan font Inter */
+body {
+    font-family: 'Inter', sans-serif;
+}
+/* Efek klik tombol yang lebih baik */
+.btn-calc {
+    transition: all 0.1s ease-in-out;
+}
+.btn-calc:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Kontainer utama kalkulator */
+.calculator {
+    width: 300px; /* Lebar umum kalkulator */
+    background-color: #3a4750; /* Warna latar belakang gelap untuk body kalkulator */
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Tampilan hasil/display */
+.display {
+    background-color: #1e252a; /* Warna latar belakang layar hasil yang lebih gelap */
+    color: #ffffff; /* Warna teks putih */
+    text-align: right;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    min-height: 70px;
+    overflow-x: auto; /* Memungkinkan scrolling horizontal jika angka terlalu panjang */
+    font-size: 2.5em; /* Ukuran font besar untuk hasil */
+    word-wrap: break-word;
+}
+
+/* Grid untuk tombol */
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 kolom dengan lebar sama */
+    gap: 10px; /* Jarak antar tombol */
+}
+
+/* Styling umum untuk semua tombol kalkulator */
+.btn-calc {
+    /* Properti dasar sudah ada di atas, ini penambahan visual */
+    background-color: #4c5d6c; /* Warna tombol default */
+    color: white;
+    border: none;
+    padding: 20px 0;
+    font-size: 1.2em;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Styling untuk tombol operator (misalnya +, -, x, /) */
+.btn-operator {
+    background-color: #ff9500; /* Warna operator (khas kalkulator) */
+    color: white;
+}
+
+/* Styling untuk tombol fungsi khusus (misalnya AC, C, %) */
+.btn-function {
+    background-color: #607d8b; /* Warna abu-abu yang berbeda */
+}
+
+/* Styling untuk tombol 0 agar mengambil 2 kolom (opsional) */
+.btn-zero {
+    grid-column: span 2;
+    text-align: left;
+    padding-left: 30px;
+}
+		
+		
+		
+   
